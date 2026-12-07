@@ -35,51 +35,68 @@ Medyczny – KPP
 • Procedury KPP i segregacja poszkodowanych w zdarzeniach masowych (TST) – z oficjalnych załączników
 • Pytania egzaminacyjne KPP do nauki
 • Wzór karty KPP
+
 ADR – towary niebezpieczne
 • Wyszukiwarka z pomarańczowej tablicy: wpisujesz numer zagrożenia i numer UN, dostajesz substancję i dane z Tabeli A ADR 2025
 • Nalepki ADR (oryginalne rysunki), oznaczenia, diamenty, piktogramy CLP/GHS
 • Butle z gazami, stężenia gazów, karty wiedzy
+
 Kalkulatory strażackie (zawsze z wzorem, założeniami i źródłem)
 • Czas pracy w aparacie ODO
 • Prądownice, straty w wężach, woda gaśnicza
 • Piana, para wodna, przeliczniki jednostek i tabele
+
 Mapy
 • Hydranty i źródła wody, AED (z przyciskiem „Najbliższy AED”), schrony i syreny
 • Jednostki straży, Pogotowie i służby, mapa rejonu KM PSP Gliwice
 • IMGW: stacje hydro i meteo, mapa ostrzeżeń, radar opadów i burz
 • Zagrożenie pożarowe lasów, utrudnienia GDDKiA, wypadki (TomTom – z własnym kluczem)
+
 LPR – Lotnicze Pogotowie Ratunkowe
 • Śmigłowce LPR w powietrzu na żywo (mapa ADS-B)
 • Stan baz „Ratownik”, tabela baz i lądowiska
 • Historia lotów (z własnym kluczem FlyItalyADSB)
+
 RSO / RCB
 • Komunikaty Regionalnego Systemu Ostrzegania z filtrami (województwo, Gliwice i powiat, kategoria)
 • Komunikaty Rządowego Centrum Bezpieczeństwa
+
 OLiOC – obrona cywilna i ochrona ludności
 • Sygnały alarmowe i komunikaty ostrzegawcze, wizualny sygnał alarmowy
 • Profile jednostek OSP w ochronie ludności, powódź, zagrożenia CBRN
 • Flagi sygnałowe, znaki dla pilotów śmigłowców, Poradnik RCB
+
 Karty Ratownicze Pojazdów – wyszukiwarka kartyratownicze.pl w oknie aplikacji
+
 Telefony alarmowe – numery alarmowe i własne (np. Stanowisko Kierowania) z przyciskiem „Zadzwoń”
 
 Jednostka i organizacja
+
 OSP
 • Liczniki wyjazdów jednostki i Twoje (pożary, miejscowe zagrożenia, alarmy fałszywe) z historią i statystykami wieloletnimi
 • Strażacy z własnymi licznikami, ewidencja zdarzeń
 • Podręcznik OSP – karty wiedzy z możliwością własnych notatek
 • Ekwiwalent za udział w działaniach i szkoleniach (stawki z uchwały Rady Miasta Gliwice)
+
 Sprzęt OSP – rejestr sprzętu z terminami przeglądów, zdjęciami i dokumentami
+
 Kalendarz
 • Widok miesiąca, tygodnia i lista wydarzeń (ćwiczenia, zebrania, przeglądy, sprawy prywatne)
 • Przypomnienia i składki członkowskie z terminami płatności
 • Zmiany PSP
+
 Notatki – własny notatnik (OSP, medyczne, szkolenia, osobiste) z załącznikami, zdjęciami i notatkami głosowymi
+
 Biblioteka
 • Materiały: zdjęcia, PDF-y, dokumenty, nagrania – dostępne bez internetu
 • Baza wiedzy OSP i Dokumenty (np. zaświadczenia) z opcjonalnym PIN-em
+
 Łączność – numery operacyjne, telefony alarmowe i kryptonimy
+
 Wiadomości – nagłówki z wybranych stron (m.in. gotowe źródła z Gliwic), ulubione, słowa kluczowe, dzwonek przy ważnych źródłach
+
 Przydatne strony – własna lista linków
+
 Ulubione – jedno miejsce na najczęściej używane karty, kalkulatory, materiały i linki
 
 W całej aplikacji
