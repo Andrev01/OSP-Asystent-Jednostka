@@ -8,17 +8,15 @@ Po instalacji aplikacja poprosi o hasło autoryzacji – otrzymasz je od autora.
 ## Instalacja
 
 Krok 1 – dotknij linku „Pobierz” powyżej (najlepiej na telefonie).
-
 Krok 2 – otwórz pobrany plik Asystent-Druha-OSP.apk z folderu Pobrane (Android może poprosić o zgodę na instalację z tego źródła).
-
 Krok 3 – uruchom aplikację i wpisz hasło autoryzacji.
 
 Aplikacja sama sprawdza, czy jest nowsza wersja, i pokazuje informację w panelu powiadomień (dzwonek). Wszystkie wersje: zakładka Releases.
 
-Autor: Andrzej Chodorowski. Aplikacja pomocnicza, nie jest oficjalnym narzędziem żadnej instytucji.
+Autor: Andrzej Chodorowski. **Aplikacja pomocnicza, nie jest oficjalnym narzędziem żadnej instytucji.**
 
 
-Asystent Druha OSP – co potrafi aplikacja
+**Asystent Druha OSP – co potrafi aplikacja**
 
 Asystent Druha OSP to darmowa aplikacja na Androida dla strażaków naszej jednostki: KPP, ADR, kalkulatory, mapy, LPR, ostrzeżenia, sprzęt i kalendarz w jednym miejscu, w telefonie.
 
@@ -30,76 +28,78 @@ Asystent Druha OSP to darmowa aplikacja na Androida dla strażaków naszej jedno
 
 To aplikacja pomocnicza – nie jest oficjalnym narzędziem PSP ani żadnej instytucji. W razie wątpliwości obowiązują oryginalne dokumenty, przepisy i polecenia KDR.
 
-Na akcji i w ratownictwie
-Medyczny – KPP
+
+**Na akcji i w ratownictwie**
+
+**Medyczny – KPP**
 • Procedury KPP i segregacja poszkodowanych w zdarzeniach masowych (TST) – z oficjalnych załączników
 • Pytania egzaminacyjne KPP do nauki
 • Wzór karty KPP
 
-ADR – towary niebezpieczne
+**ADR – towary niebezpieczne**
 • Wyszukiwarka z pomarańczowej tablicy: wpisujesz numer zagrożenia i numer UN, dostajesz substancję i dane z Tabeli A ADR 2025
 • Nalepki ADR (oryginalne rysunki), oznaczenia, diamenty, piktogramy CLP/GHS
 • Butle z gazami, stężenia gazów, karty wiedzy
 
-Kalkulatory strażackie (zawsze z wzorem, założeniami i źródłem)
+**Kalkulatory strażackie (zawsze z wzorem, założeniami i źródłem)**
 • Czas pracy w aparacie ODO
 • Prądownice, straty w wężach, woda gaśnicza
 • Piana, para wodna, przeliczniki jednostek i tabele
 
-Mapy
+**Mapy**
 • Hydranty i źródła wody, AED (z przyciskiem „Najbliższy AED”), schrony i syreny
 • Jednostki straży, Pogotowie i służby, mapa rejonu KM PSP Gliwice
 • IMGW: stacje hydro i meteo, mapa ostrzeżeń, radar opadów i burz
 • Zagrożenie pożarowe lasów, utrudnienia GDDKiA, wypadki (TomTom – z własnym kluczem)
 
-LPR – Lotnicze Pogotowie Ratunkowe
+**LPR – Lotnicze Pogotowie Ratunkowe**
 • Śmigłowce LPR w powietrzu na żywo (mapa ADS-B)
 • Stan baz „Ratownik”, tabela baz i lądowiska
 • Historia lotów (z własnym kluczem FlyItalyADSB)
 
-RSO / RCB
+**RSO / RCB**
 • Komunikaty Regionalnego Systemu Ostrzegania z filtrami (województwo, Gliwice i powiat, kategoria)
 • Komunikaty Rządowego Centrum Bezpieczeństwa
 
-OLiOC – obrona cywilna i ochrona ludności
+**OLiOC – obrona cywilna i ochrona ludności**
 • Sygnały alarmowe i komunikaty ostrzegawcze, wizualny sygnał alarmowy
 • Profile jednostek OSP w ochronie ludności, powódź, zagrożenia CBRN
 • Flagi sygnałowe, znaki dla pilotów śmigłowców, Poradnik RCB
 
-Karty Ratownicze Pojazdów – wyszukiwarka kartyratownicze.pl w oknie aplikacji
+**Karty Ratownicze Pojazdów** – wyszukiwarka kartyratownicze.pl w oknie aplikacji
 
-Telefony alarmowe – numery alarmowe i własne (np. Stanowisko Kierowania) z przyciskiem „Zadzwoń”
+**Telefony alarmowe** – numery alarmowe i własne (np. Stanowisko Kierowania) z przyciskiem „Zadzwoń”
 
-Jednostka i organizacja
+**Jednostka i organizacja**
 
-OSP
+**OSP**
 • Liczniki wyjazdów jednostki i Twoje (pożary, miejscowe zagrożenia, alarmy fałszywe) z historią i statystykami wieloletnimi
 • Strażacy z własnymi licznikami, ewidencja zdarzeń
 • Podręcznik OSP – karty wiedzy z możliwością własnych notatek
 • Ekwiwalent za udział w działaniach i szkoleniach (stawki z uchwały Rady Miasta Gliwice)
 
-Sprzęt OSP – rejestr sprzętu z terminami przeglądów, zdjęciami i dokumentami
+**Sprzęt OSP** – rejestr sprzętu z terminami przeglądów, zdjęciami i dokumentami
 
-Kalendarz
+**Kalendarz**
 • Widok miesiąca, tygodnia i lista wydarzeń (ćwiczenia, zebrania, przeglądy, sprawy prywatne)
 • Przypomnienia i składki członkowskie z terminami płatności
 • Zmiany PSP
 
-Notatki – własny notatnik (OSP, medyczne, szkolenia, osobiste) z załącznikami, zdjęciami i notatkami głosowymi
+**Notatki** – własny notatnik (OSP, medyczne, szkolenia, osobiste) z załącznikami, zdjęciami i notatkami głosowymi
 
-Biblioteka
+**Biblioteka**
 • Materiały: zdjęcia, PDF-y, dokumenty, nagrania – dostępne bez internetu
 • Baza wiedzy OSP i Dokumenty (np. zaświadczenia) z opcjonalnym PIN-em
 
-Łączność – numery operacyjne, telefony alarmowe i kryptonimy
+**Łączność** – numery operacyjne, telefony alarmowe i kryptonimy
 
-Wiadomości – nagłówki z wybranych stron (m.in. gotowe źródła z Gliwic), ulubione, słowa kluczowe, dzwonek przy ważnych źródłach
+**Wiadomości** – nagłówki z wybranych stron (m.in. gotowe źródła z Gliwic), ulubione, słowa kluczowe, dzwonek przy ważnych źródłach
 
-Przydatne strony – własna lista linków
+**Przydatne strony** – własna lista linków
 
-Ulubione – jedno miejsce na najczęściej używane karty, kalkulatory, materiały i linki
+**Ulubione** – jedno miejsce na najczęściej używane karty, kalkulatory, materiały i linki
 
-W całej aplikacji
+**W całej aplikacji**
 • Wyszukiwarka – jedno pole przeszukuje wszystkie moduły, karty, kalkulatory i Twoje wpisy
 • Własny ekran główny – kafelki modułów przenosisz między ekranem głównym a „Moim panelem”
 • Powiadomienia (dzwonek) – osobny przełącznik dla każdego rodzaju:
@@ -113,12 +113,13 @@ o informacja o nowej wersji aplikacji
 • Aktualizacje – aplikacja sama sprawdza nową wersję i pokazuje ją w dzwonku
 • Telefon i tablet – układ dopasowuje się do ekranu
 
-Jak zacząć
+**Jak zacząć**
 
-Otwórz na telefonie stronę github.com/Andrev01/OSP-Asystent-Jednostka albo zeskanuj kod QR.
-Dotknij „Pobierz najnowszą wersję (APK)”.
-Otwórz pobrany plik z folderu Pobrane. Android może poprosić o zgodę na instalację spoza Sklepu Play – zezwól tylko dla tej instalacji.
-Uruchom aplikację i wpisz hasło autoryzacji od autora.
+1. Otwórz na telefonie stronę github.com/Andrev01/OSP-Asystent-Jednostka albo zeskanuj kod QR.
+2. Dotknij „Pobierz najnowszą wersję (APK)”.
+3. Otwórz pobrany plik z folderu Pobrane. Android może poprosić o zgodę na instalację spoza Sklepu Play – zezwól tylko dla tej instalacji.
+4. Uruchom aplikację i wpisz hasło autoryzacji od autora.
+
 Opcjonalnie: w Ustawieniach włącz blokadę PIN, kopie zapasowe i wybrane powiadomienia.
 Uwagi i pomysły zgłaszaj autorowi – wejdą do kolejnych wersji.
 
