@@ -1,17 +1,19 @@
 # Asystent Druha OSP
 
-Wydania aplikacji Android „Asystent Druha OSP” dla strażaków jednostki OSP.
+Aplikacja Android dla strażaków jednostki OSP.
 
-To repozytorium zawiera tylko gotowe pliki APK (zakładka Releases), bez kodu źródłowego.
+## [⬇ POBIERZ NAJNOWSZĄ WERSJĘ (APK)](https://github.com/Andrev01/OSP-Asystent-Jednostka/releases/latest/download/Asystent-Druha-OSP.apk)
 
-## Instalacja i aktualizacja
+Po instalacji aplikacja poprosi o hasło autoryzacji – otrzymasz je od autora. Wystarczy wpisać je raz.
 
-Krok 1 – otwórz zakładkę Releases i wybierz najnowsze wydanie.
+## Instalacja
 
-Krok 2 – pobierz plik APK z sekcji Assets.
+Krok 1 – dotknij linku „Pobierz” powyżej (najlepiej na telefonie).
 
-Krok 3 – zainstaluj go z folderu Pobrane (Android może poprosić o zgodę na instalację z tego źródła).
+Krok 2 – otwórz pobrany plik Asystent-Druha-OSP.apk z folderu Pobrane (Android może poprosić o zgodę na instalację z tego źródła).
 
-Aplikacja sama sprawdza, czy jest nowsze wydanie, i otwiera jego stronę. Plik pobierasz i instalujesz sam.
+Krok 3 – uruchom aplikację i wpisz hasło autoryzacji.
 
-Aplikacja jest pomocnicza i nie jest oficjalnym narzędziem żadnej instytucji.
+Aplikacja sama sprawdza, czy jest nowsza wersja, i pokazuje informację w panelu powiadomień (dzwonek). Wszystkie wersje: zakładka Releases.
+
+Autor: Andrzej Chodorowski. Aplikacja pomocnicza, nie jest oficjalnym narzędziem żadnej instytucji.
