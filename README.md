@@ -78,6 +78,12 @@ To aplikacja pomocnicza – nie jest oficjalnym narzędziem PSP ani żadnej inst
 • Podręcznik OSP – karty wiedzy z możliwością własnych notatek
 • Ekwiwalent za udział w działaniach i szkoleniach (stawki z uchwały Rady Miasta Gliwice)
 
+**Moduł KDR / Dowódca** – materiały dla kierującego działaniem ratowniczym, zebrane w jednym miejscu:
+• Karta zdarzenia: godziny akcji, zastępy z obsadą, odcinki bojowe, rejestr decyzji na jednej osi czasu i eksport do PDF po zakończeniu działań.
+• Protokół przekazania terenu, obiektu lub mienia: wzór druku, podstawa prawna i gotowe szablony treści do najczęstszych zdarzeń.
+• Uprawnienia KDR, schematy łączności i art. 69 Prawa budowlanego.
+• Szybki dostęp na akcji: ADR, Gdzie jestem, Mapy oraz skróty do najważniejszych zdarzeń w Podręczniku OSP.
+
 **Sprzęt OSP** – rejestr sprzętu z terminami przeglądów, zdjęciami i dokumentami
 
 **Kalendarz**
