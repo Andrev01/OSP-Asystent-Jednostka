@@ -20,7 +20,7 @@ Autor: Andrzej Chodorowski. **Aplikacja pomocnicza, nie jest oficjalnym narzędz
 
 Asystent Druha OSP to darmowa aplikacja na Androida dla strażaków naszej jednostki: KPP, ADR, kalkulatory, mapy, LPR, ostrzeżenia, sprzęt i kalendarz w jednym miejscu, w telefonie.
 
-• Wersja: 0.9.0 (wersja testowa – 1.0.0 po pierwszych uwagach od druhów)
+• Wersja: 0.9.2 (wersja testowa – 1.0.0 po pierwszych uwagach od druhów)
 • Autor: Andrzej Chodorowski
 • Pobieranie: strona github.com/Andrev01/OSP-Asystent-Jednostka – przycisk „Pobierz najnowszą wersję” albo kod QR
 • Hasło autoryzacji: podaje autor osobiście – wpisujesz je raz, po pierwszym uruchomieniu
