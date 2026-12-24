@@ -78,11 +78,28 @@ To aplikacja pomocnicza – nie jest oficjalnym narzędziem PSP ani żadnej inst
 • Podręcznik OSP – karty wiedzy z możliwością własnych notatek
 • Ekwiwalent za udział w działaniach i szkoleniach (stawki z uchwały Rady Miasta Gliwice)
 
-**Moduł KDR / Dowódca** – materiały dla kierującego działaniem ratowniczym, zebrane w jednym miejscu:
-• Karta zdarzenia: godziny akcji, zastępy z obsadą, odcinki bojowe, rejestr decyzji na jednej osi czasu i eksport do PDF po zakończeniu działań.
-• Protokół przekazania terenu, obiektu lub mienia: wzór druku, podstawa prawna i gotowe szablony treści do najczęstszych zdarzeń.
-• Uprawnienia KDR, schematy łączności i art. 69 Prawa budowlanego.
-• Szybki dostęp na akcji: ADR, Gdzie jestem, Mapy oraz skróty do najważniejszych zdarzeń w Podręczniku OSP.
+**Moduł KDR / Dowódca** – materiały i narzędzia dla kierującego działaniem ratowniczym, zebrane w jednym miejscu:
+
+**Karta zdarzenia**
+• Godziny akcji jednym dotknięciem: od wyjazdu, przez udzielenie pomocy, ZRM, lokalizację pożaru i przekazanie dowodzenia, po powrót do bazy
+• Zastępy z obsadą: wóz, przyczepa, dowódca, kierowca, Rota 1 i Rota 2
+• Odcinki bojowe i rejestr decyzji KDR na jednej osi czasu, z możliwością poprawiania wpisów
+• Miejsce zdarzenia z GPS: przycisk „Wstaw z „Gdzie jestem””
+• Po akcji: eksport do PDF z logo OSP, kopiowanie jako tekst i wpis do ewidencji zdarzeń
+• „Trwa zdarzenie”: czas akcji widoczny w aplikacji, a po włączeniu także w powiadomieniu na pasku telefonu
+
+**Check-listy**
+• 6 list do odhaczania: pierwsze minuty, bezpieczeństwo, sygnały do wycofania, przed wydaniem polecenia, przed zmianą taktyki i zakończenie
+• Osobne zaznaczenia dla każdej karty zdarzenia
+
+**Materiały**
+• Podręcznik KDR: 12 rozdziałów, m.in. rola i uprawnienia KDR, podejmowanie decyzji i pierwsze minuty działań
+• Uprawnienia KDR, podstawowe akty prawne i art. 69 Prawa budowlanego
+• Protokół przekazania terenu, obiektu lub mienia: wzór druku, podstawa prawna i gotowe szablony treści do najczęstszych zdarzeń
+• Schematy zabezpieczenia autostrad A1 i A4 oraz węzeł Gliwice Sośnica, z przybliżaniem na cały ekran
+• Schematy łączności, kanały robocze sieci powiatowej i szablon meldunku wstępnego
+
+**Szybki dostęp na akcji:** ADR, Gdzie jestem, Mapy, numery operacyjne i kryptonimy oraz skróty do najważniejszych zdarzeń w Podręczniku OSP
 
 **Sprzęt OSP** – rejestr sprzętu z terminami przeglądów, zdjęciami i dokumentami
 
