@@ -76,6 +76,7 @@ To aplikacja pomocnicza – nie jest oficjalnym narzędziem PSP ani żadnej inst
 • Liczniki wyjazdów jednostki i Twoje (pożary, miejscowe zagrożenia, alarmy fałszywe) z historią i statystykami wieloletnimi
 • Strażacy z własnymi licznikami, ewidencja zdarzeń
 • Podręcznik OSP – karty wiedzy z możliwością własnych notatek
+• Test OTWP: 162 pytania, egzamin (40 pytań, 40 minut), ćwiczenia i powtórka błędów. Pytania: [KM PSP w Świętochłowicach](https://www.gov.pl/web/kmpsp-swietochlowice/otwp2026), licencja [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pl); wybór pytań, poprawiony zapis
 • Ekwiwalent za udział w działaniach i szkoleniach (stawki z uchwały Rady Miasta Gliwice)
 
 **Moduł KDR / Dowódca** – materiały i narzędzia dla kierującego działaniem ratowniczym, zebrane w jednym miejscu:
@@ -85,6 +86,9 @@ To aplikacja pomocnicza – nie jest oficjalnym narzędziem PSP ani żadnej inst
 • Zastępy z obsadą: wóz, przyczepa, dowódca, kierowca, Rota 1 i Rota 2
 • Odcinki bojowe i rejestr decyzji KDR na jednej osi czasu, z możliwością poprawiania wpisów
 • Miejsce zdarzenia z GPS: przycisk „Wstaw z „Gdzie jestem””
+• Zdjęcia z aparatu lub galerii dołączane do karty, z podpisem i godziną
+• Szkic sytuacyjny: na mapie, na zdjęciu albo na czystej kartce
+• Zdjęcia i szkice można dodać do PDF z akcji
 • Po akcji: eksport do PDF z logo OSP, kopiowanie jako tekst i wpis do ewidencji zdarzeń
 • „Trwa zdarzenie”: czas akcji widoczny w aplikacji, a po włączeniu także w powiadomieniu na pasku telefonu
 
