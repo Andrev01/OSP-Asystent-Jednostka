@@ -20,7 +20,7 @@ Autor: Andrzej Chodorowski. **Aplikacja pomocnicza, nie jest oficjalnym narzędz
 
 Asystent Druha OSP to darmowa aplikacja na Androida dla strażaków naszej jednostki: KPP, ADR, kalkulatory, mapy, LPR, ostrzeżenia, sprzęt i kalendarz w jednym miejscu, w telefonie.
 
-• Wersja: 0.9.4 (wersja testowa – 1.0.0 po pierwszych uwagach od druhów)
+• Wersja: 0.9.5 (wersja testowa – 1.0.0 po pierwszych uwagach od druhów)
 • Autor: Andrzej Chodorowski
 • Pobieranie: strona github.com/Andrev01/OSP-Asystent-Jednostka – przycisk „Pobierz najnowszą wersję” albo kod QR
 • Hasło autoryzacji: podaje autor osobiście – wpisujesz je raz, po pierwszym uruchomieniu
@@ -68,6 +68,11 @@ To aplikacja pomocnicza – nie jest oficjalnym narzędziem PSP ani żadnej inst
 
 **Karty Ratownicze Pojazdów** – wyszukiwarka kartyratownicze.pl w oknie aplikacji
 
+**Kolej**
+• Odczyt numeru z żółtej naklejki: linia kolejowa i kilometr
+• Mapa ponad 12 000 przejazdów, wyszukiwanie po numerze także bez internetu
+• Jak odczytać kilometr ze słupów i słupków przy torach
+
 **Telefony alarmowe** – numery alarmowe i własne (np. Stanowisko Kierowania) z przyciskiem „Zadzwoń”
 
 **Jednostka i organizacja**
@@ -75,17 +80,18 @@ To aplikacja pomocnicza – nie jest oficjalnym narzędziem PSP ani żadnej inst
 **OSP**
 • Liczniki wyjazdów jednostki i Twoje (pożary, miejscowe zagrożenia, alarmy fałszywe) z historią i statystykami wieloletnimi
 • Strażacy z własnymi licznikami, ewidencja zdarzeń
-• Podręcznik OSP – karty wiedzy z możliwością własnych notatek
+• Podręcznik OSP – karty wiedzy z możliwością własnych notatek, w tym wybór i zabezpieczenie lądowiska dla śmigłowca LPR
 • Test OTWP: 162 pytania, egzamin (40 pytań, 40 minut), ćwiczenia i powtórka błędów. Pytania: [KM PSP w Świętochłowicach](https://www.gov.pl/web/kmpsp-swietochlowice/otwp2026), licencja [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pl); wybór pytań, poprawiony zapis
 • Ekwiwalent za udział w działaniach i szkoleniach (stawki z uchwały Rady Miasta Gliwice)
 
 **Moduł KDR / Dowódca** – materiały i narzędzia dla kierującego działaniem ratowniczym, zebrane w jednym miejscu:
 
 **Karta zdarzenia**
-• Godziny akcji jednym dotknięciem: od wyjazdu, przez udzielenie pomocy, ZRM, lokalizację pożaru i przekazanie dowodzenia, po powrót do bazy
+• Godziny akcji jednym dotknięciem: od wyjazdu, przez udzielenie pomocy, ZRM, przylot i odlot LPR, lokalizację pożaru i przekazanie dowodzenia, po powrót do bazy
 • Zastępy z obsadą: wóz, przyczepa, dowódca, kierowca, Rota 1 i Rota 2
 • Odcinki bojowe i rejestr decyzji KDR na jednej osi czasu, z możliwością poprawiania wpisów
 • Miejsce zdarzenia z GPS: przycisk „Wstaw z „Gdzie jestem””
+• Miejsce ze słupka przy drodze (numer drogi i pikietaż) albo z żółtej naklejki na przejeździe kolejowym
 • Zdjęcia z aparatu lub galerii dołączane do karty, z podpisem i godziną
 • Szkic sytuacyjny: na mapie, na zdjęciu albo na czystej kartce
 • Zdjęcia i szkice można dodać do PDF z akcji
@@ -93,7 +99,7 @@ To aplikacja pomocnicza – nie jest oficjalnym narzędziem PSP ani żadnej inst
 • „Trwa zdarzenie”: czas akcji widoczny w aplikacji, a po włączeniu także w powiadomieniu na pasku telefonu
 
 **Check-listy**
-• 6 list do odhaczania: pierwsze minuty, bezpieczeństwo, sygnały do wycofania, przed wydaniem polecenia, przed zmianą taktyki i zakończenie
+• 7 list do odhaczania: pierwsze minuty, bezpieczeństwo, sygnały do wycofania, przed wydaniem polecenia, przed zmianą taktyki, zakończenie i zdarzenie na torach
 • Osobne zaznaczenia dla każdej karty zdarzenia
 
 **Materiały**
